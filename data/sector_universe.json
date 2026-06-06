@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "description": "NSE sector universe for the Stock Market Sector Analysis & Portfolio Dashboard",
+    "exchange": "NSE",
+    "yfinance_suffix": ".NS",
+    "benchmark": "^NSEI",
+    "benchmark_name": "NIFTY 50",
+    "last_updated": "2026-06-06"
+  },
+  "sectors": {
+    "IT": {
+      "description": "Information Technology services and products",
+      "tickers": ["TCS", "INFY", "WIPRO", "HCLTECH", "TECHM"]
+    },
+    "Bank": {
+      "description": "Commercial and private sector banks",
+      "tickers": ["HDFCBANK", "ICICIBANK", "SBIN", "KOTAKBANK", "AXISBANK", "INDUSINDBK"]
+    },
+    "Pharma": {
+      "description": "Pharmaceuticals, biotech and healthcare",
+      "tickers": ["SUNPHARMA", "DRREDDY", "CIPLA", "DIVISLAB", "LUPIN"]
+    },
+    "Auto": {
+      "description": "Automobile manufacturers, ancillaries and two-wheelers",
+      "tickers": ["MARUTI", "M&M", "BAJAJ-AUTO", "HEROMOTOCO", "EICHERMOT", "TVSMOTOR", "BHARATFORG", "BOSCHLTD"]
+    },
+    "FMCG": {
+      "description": "Fast-moving consumer goods",
+      "tickers": ["HINDUNILVR", "ITC", "NESTLEIND", "BRITANNIA", "DABUR"]
+    },
+    "Metal": {
+      "description": "Metals, mining and steel",
+      "tickers": ["TATASTEEL", "HINDALCO", "VEDL", "JSWSTEEL", "COALINDIA"]
+    },
+    "Energy": {
+      "description": "Oil, gas, power and utilities",
+      "tickers": ["RELIANCE", "ONGC", "POWERGRID", "NTPC", "BPCL", "IOC"]
+    },
+    "Realty": {
+      "description": "Real estate developers and housing finance",
+      "tickers": ["DLF", "GODREJPROP", "OBEROIRLTY", "PRESTIGE"]
+    },
+    "Infra": {
+      "description": "Construction, cement and infrastructure",
+      "tickers": ["LT", "ADANIPORTS", "ULTRACEMCO", "GRASIM"]
+    },
+    "Finance": {
+      "description": "Non-banking finance, insurance and asset management",
+      "tickers": ["BAJFINANCE", "HDFCAMC", "SBILIFE", "ICICIPRULI"]
+    }
+  }
+}
